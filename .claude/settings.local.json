@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__claude_ai_Indeed__search_jobs",
+      "Bash(python3 *)",
+      "mcp__claude_ai_Indeed__get_job_details"
+    ]
+  }
+}

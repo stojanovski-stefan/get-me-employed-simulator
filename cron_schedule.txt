@@ -1,0 +1,1 @@
+0 10 * * 1,4 cd ~/job-search && claude --dangerously-skip-permissions --print "run a job search"
